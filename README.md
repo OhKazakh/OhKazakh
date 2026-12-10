@@ -1,25 +1,28 @@
 # Danial Baluanov
 
-AI and software engineer based in Seoul. I study Global IT Convergence at Seoul National University of Science and Technology (SeoulTech) on a full international scholarship.
+Danial Baluanov is a full-stack and AI developer, project manager, designer and COO from Kazakhstan, based in Seoul. Danial studies Global IT Convergence at Seoul National University of Science and Technology (SeoulTech) on a full international scholarship. Since 2024 Danial has been an AI and software engineer and COO at tgo.gg.
 
 ## Projects
 
-**[Formula Analyst](https://github.com/OhKazakh/formula-analyst)** · [live app](https://formula-analyst.streamlit.app/)
-Race analysis for every Grand Prix weekend since 2018: track replay, timing, telemetry, a tyre-wear model that drives a strategy simulator, race predictions and a Monte Carlo title simulation. The data syncs and the models retrain every week through GitHub Actions. 173 unit tests in CI.
-`Python` `scikit-learn` `pandas` `Plotly` `Streamlit` `FastF1` `Docker`
+**Pit Wall**
+A Codegeist 2026 entry that turns race timing data into a Confluence debrief, with a Rovo agent that answers questions about it through 5 actions.
+[Code](https://github.com/OhKazakh/pit-wall) · [Demo video](https://youtu.be/gVYq1zWLjPg)
 
-**[GreenRanger](https://github.com/OhKazakh/greenranger-v2)** · [greenranger.kz](https://greenranger.kz)
-1st place out of 475 participants at Hack 4 Humanity 2025. A map of verified recycling drop-off points in Astana, with filters by material, nearest open point and directions, in English, Russian and Kazakh.
-`Next.js` `TypeScript` `NestJS` `PostgreSQL` `Prisma` `Google Maps`
+**Formula Analyst**
+A race analysis dashboard covering 972 Formula 1 sessions since 2018, with track replay, telemetry, tyre strategy and race predictions.
+[Code](https://github.com/OhKazakh/formula-analyst) · [Live app](https://formula-analyst.streamlit.app/)
 
-**AI translation pipeline** · private, built at tgo.gg
-Six language-specific models fine-tuned on 79,000+ bilingual sentence pairs taken from 6,700+ past documents. It replaced third-party translation services for marketing content in 14 languages and handled 100+ jobs a week.
-`Python` `OpenAI API` `Google Apps Script`
+**GreenRanger**
+A map of recycling points in Astana, with a photo model that names the material in the browser, which took 1st of 475 at Hack 4 Humanity 2025.
+[Code](https://github.com/OhKazakh/greenranger-v2) · [greenranger.kz](https://greenranger.kz)
 
-## Tools I use most
+**AI translation system at tgo.gg**
+Danial fine-tuned the models for an in-house system that replaced paid translation services for marketing content in 14 languages.
+
+## Main tools
 
 Python, TypeScript, SQL · React, Next.js, NestJS, PostgreSQL · OpenAI and Claude APIs, fine-tuning, RAG, MCP · Docker, GitHub Actions, pytest
 
-## Contact
+## Links
 
-[LinkedIn](https://www.linkedin.com/in/danialonly) · [Instagram](https://www.instagram.com/ohkazakh)
+[danialbaluanov.com](https://danialbaluanov.com) · [LinkedIn](https://www.linkedin.com/in/danialonly) · [Instagram](https://www.instagram.com/ohkazakh)
