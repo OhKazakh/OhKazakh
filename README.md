@@ -4,6 +4,10 @@ I'm a full-stack and AI developer, project manager, designer and COO from Kazakh
 
 ## Projects
 
+**Otto**
+A voice assistant for Ray-Ban Meta Gen 2 glasses that you build and run yourself: the iPhone app listens and speaks, and Claude Code on your own Mac does the thinking. A hobby project I built with Claude Code, pre-release, for personal testing.
+[Code](https://github.com/OhKazakh/otto-glasses) · [Demo (simulator)](https://github.com/OhKazakh/otto-glasses#demo)
+
 **Pit Wall**
 My Codegeist 2026 entry turns race timing data into a Confluence debrief, with a Rovo agent that answers questions about it through 5 actions.
 [Code](https://github.com/OhKazakh/pit-wall) · [Demo video](https://youtu.be/gVYq1zWLjPg)
