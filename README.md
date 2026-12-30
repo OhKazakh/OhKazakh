@@ -29,6 +29,11 @@ Merged fixes:
 - [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9301): videos play inline, so they autoplay on iPhone Safari
 - [vt-pbf](https://github.com/maplibre/vt-pbf/pull/77): Date properties are written as ISO strings
 - [Copier](https://github.com/copier-org/copier/pull/3006): an update now fails when git cannot reapply your project changes
+- [MNE-Python](https://github.com/mne-tools/mne-python/pull/14794): shrunk covariance cross-validation no longer raises spurious warnings
+- [Panel](https://github.com/holoviz/panel/pull/9497): uploaded files are serialized from their rendered pane
+- [Panel](https://github.com/holoviz/panel/pull/9463): byte-like chat messages are serialized as a placeholder
+- [authentik](https://github.com/goauthentik/authentik/pull/29124): a policy binding whose target was deleted no longer fails when printed
+- [Dreamshift](https://github.com/dreamshiftdev/dreamshift/pull/7855): "at 17h" in Remind and Send later means 17:00, not 17 hours from now
 
 ## Tools I use most
 
